@@ -73,7 +73,7 @@ that script locally.
 | `src/lib/bulletin.ts` | US timeline maths — advances and retrogressions, trend series, average pace, wait estimates |
 | `src/lib/canada.ts` | Canadian draw categories and helpers |
 
-Built with Next.js 15 and TypeScript, server-rendered.
+Built with Next.js 16 and TypeScript, statically generated at build time.
 
 ---
 
